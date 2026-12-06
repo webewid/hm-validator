@@ -1,16 +1,16 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('./config');
-// const app = require('./app');
+const app = require('./app');
 const pool = require('./db');
 
 const express = require('express');
 const cors = require('cors');
-const app = express();
+// const app = express();
 
 const allowedOrigins = [
-  'https://monitoringcontrol.id',
-  'https://www.monitoringcontrol.id',
+  'https://upright-indigo-giraffe-37.hostingersite.com',
+  'https://www.upright-indigo-giraffe-37.hostingersite.com',
 ];
 
 app.use(
